@@ -1,0 +1,1299 @@
+.heading{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(12, 39, 24, 1);
+    height: 48px;
+     /* z-index: 1000;
+    position: sticky;
+    top: 0; */
+}
+.phone-icon{
+    height: 18px;
+    width: 18px;
+    /* margin-left: 20px; */
+    opacity: 70%;
+}
+.items{
+    display: flex;
+    align-items: center;
+}
+.phone-number{
+    color: white;
+    font-size: 12px;
+    /* margin-left: 8px; */
+    font-weight: 500;
+    line-height: 145%;
+    opacity: 70%;
+}
+.phone{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-left:5%;
+}
+.discount{
+    color: rgba(255, 255, 255, 1);
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 145%;
+    margin-right: 20px;
+    opacity: 70%;
+}
+.shop-now{
+    color: #FBBC05;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 145%;
+    /* margin-right: 20px; */
+    /* cursor: pointer; */
+    border-left: 1px solid rgba(255, 255, 255, 1);
+    padding-left: 24px;
+}
+.language{
+    background-color: transparent;
+    border: none;
+    color: white;
+    width: 41px;
+    height: 20px;
+    border-radius: 6px;
+    opacity: 70%;
+}
+.flag{
+    width: 20px;
+    height: 20px;
+}
+.nigeria{
+    font-weight: 600;
+    font-size: 12px;
+    background-color: transparent;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    opacity: 70%;
+    /* line-height: 100%; */
+}
+.off{
+    display: flex;
+    align-items: center;
+    width: 204px;
+    justify-content: space-between;
+    margin-right: 5%;
+}
+.plane{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-top: 25px;
+    padding-left: 5%;
+    /* z-index: 1000;
+    position: sticky;
+    top: 0; */
+}
+.logo{
+    width: 42.74px;
+    height: 43.74px;
+}
+.categories{
+    width: 248px;
+    display: flex;
+    gap: 32px;
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 24px;
+    margin-left: 14%;
+    margin-top: -2.5%;
+    color: #475367;
+}
+.search{
+    width: 499px;
+    height: 28px;
+    gap: 32px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    padding-left: 40%;
+    margin-top: -2.5%;
+}
+.here{
+    width: 389px;
+    height: 36px;
+    gap: 4px;
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    border: 1px solid #F0F2F5;
+}
+.searchIcon{
+    /* position: absolute; */
+    top: 20%;
+    left: -40%;
+}
+.search-text{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #98A2B3;
+}
+.heart{
+    width: 24px;
+    height: 24px;
+    padding-top: 5%;
+}
+.icon{
+    width: 21px;
+    height: 21px;
+}
+.login{
+    width: 155px;
+    height: 56px;
+    background-color: transparent;
+    color: #2F945C;
+    border-radius: 6px;
+    border: 1.5px solid #2F945C;
+    gap: 10px;
+    /* padding: 16px 24px; */
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 24px;
+}
+.signup{
+    width: 155px;
+    height: 56px;
+    background-color: #2F945C;
+    color: white;
+    border-radius: 6px;
+    border: none;
+    gap: 10px;
+    /* padding: 16px 24px; */
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 24px;
+    margin-left: 16px;
+}
+.inss{
+    display: flex;
+    align-items: center;
+    margin-left: 78%;
+    margin-top: -2%;
+}
+.hamburger{
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+}
+.line{
+    background-image: url('../pictures/plant.png');
+    width: 90%;
+    height: 670px;
+    margin-left: 5%;
+    margin-top: 3%;
+    background-size: cover;
+    border-radius: 12px;
+}
+.lineMobile{
+    display: none;
+}
+.endless{
+    width: 235px;
+    height: 34px;
+    border-radius: 14px;
+    /* padding: 4px 12px; */
+    gap: 8px;
+    background-color: #FBBC05;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+    color: white;
+    border: none;
+    margin-top: 12%;
+    margin-left: 5%
+}
+.itams{
+    font-size: 74px;
+    font-weight: 700;
+    line-height: 80%;
+    color: white;
+    margin-top: 2%;
+    margin-left: 5%;
+}
+.right{
+    width: 24px;
+    height: 24px;
+    margin-left: 28px;
+    /* poosition: absolute; */
+    padding-top: -4%;
+}
+.shap{
+    width: 7%;
+    height: 7%;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    background-color: #2F945C;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    gap: 10px;
+    margin-top: -50px;
+    margin-left: 5%;   
+    border: none; 
+}
+.brands{
+    width: 90%;
+    height: 195px;
+}
+.brand{
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 36px;
+    margin-left: 5.5%;
+    margin-top: 2%;
+}
+.brandMobile{
+    display: none;
+}
+.brandsMobile{
+    display: none;
+}
+.nike{
+    width: 10%;
+    height: auto;
+    padding-left: 8%;
+    opacity: 50%;
+}
+.north{
+    width: 15%;
+    height: auto;
+    margin-left: 3%;
+    opacity: 50%;
+    padding-top: -5%;
+}
+.lotus{
+     width: 10%;
+    height: auto;
+    /* margin-left: 3%; */
+    opacity: 50%;
+    padding-top: -25%;
+}
+.zara{
+    width: 10%;
+    height: auto;
+    margin-left: 6%;
+    opacity: 50%;
+    padding-top: -35%;
+}
+.bran{
+    display: flex;
+}
+.etc{
+    width: 90%;
+    height: 838px;
+    margin-left: 5%;
+    margin-top: 5%;
+    /* display: flex; */
+}
+.plut{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-wrap: nowrap;
+    font-size: 104%;
+    font-weight: 600;
+    color: #2F945C;
+}
+.cate{
+    font-size: 28px;
+    font-weight: 600;
+    color: #101928;
+    line-height: 150%;
+}
+.gories{
+    display: flex;
+    justify-content: space-between;
+}
+.plusna{
+    width: 25%;
+    height: 25%;
+}
+.fast{
+    width: 50%;
+    height: 115%;
+    background-image: url('../pictures/fruit.png');
+    border-radius: 12px;
+}
+.selling{
+    width: 15%;
+    height: auto;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    background-color: #FBBC05;
+    color: white;
+    margin-top: 5%;
+    margin-left: 5%;
+}
+.shan{
+     width: 7%;
+    height: 7%;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    background-color: #2F945C;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    gap: 10px;
+    /* margin-top: -50px; */
+    margin-left: 2%;   
+    border: none; 
+}
+.tables{
+    font-size: 36px;
+    font-weight: 600;
+    color: white;
+    line-height: 44px;
+    margin-top: 75%;
+    margin-left: 5%;
+}
+.grains{
+    font-size: 36px;
+    font-weight: 600;
+    color: white;
+    line-height: 44px;
+    padding-top: 25%;
+    margin-left: 5%;
+}
+.raging{
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+    margin-left: 5%;
+}
+.beans{
+    width: 48%;
+    height: 56%;
+    background-image: url('../pictures/beans.png');
+    background-size: cover;
+    border-radius: 8px;
+    margin-top: -58%;
+    margin-left: 52%;
+}
+.apple{
+    width: 48%;
+    height: 55%;
+    background-image: url('../pictures/apple.png');
+    background-size: cover;
+    border-radius: 8px;  
+     margin-left: 52%;
+}
+.etcMobile{
+    display: none;
+}
+.best{
+    width: 90%;
+    height: auto;
+    margin-left: 5%;
+    margin-top: 20%;
+    color: #101928;
+}
+.cart{
+    width: 48px;
+    height: 44px;
+}
+.ducts{
+    font-size: 28px;
+    font-weight: 600;
+    text-wrap: nowrap;
+}
+.bock{
+    font-size: 18px;
+    font-weight: 400;
+    color: #475367;
+    line-height: 20px;
+}
+.rantee{
+    display: flex;
+    justify-content: space-between;
+}
+.provide{
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 36px;
+    text-wrap: nowrap;
+}
+.bestMobile{
+    display: none;
+}
+.market{
+    width: 90%;
+    /* height: 533px; */
+    margin-left: 5%;
+    margin-top: 5%;
+    display: flex;
+}
+.eight{
+    width: 131px;
+    height: 28px;
+    gap: 8px;
+    border-radius: 12px;
+    border: 1px solid #FBBC05;
+    padding: 4px 12px;
+    margin-top: 39px;
+    margin-left: 40px;
+    background-color: transparent;
+    color: #FBBC05; 
+}
+.arrowup{
+    width: 56px;
+    height: 56px;
+    padding-top: 28px;
+    padding-left: 437px;
+}
+.prob{
+    display: flex;
+    justify-content: space-between;
+    width: 95%;
+}
+.onion{
+    width: 50%;
+    height: 733px;
+    background-image: url('../pictures/onion.png');
+    background-size: cover;
+    border-radius: 8px;
+}
+.sho{
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 44px;
+    color: white;
+    margin-left: 40px;
+    /* margin-top: 37Fresh Tomatoes from the farm7px; */
+}
+.sha{
+    width: 141px;
+    height: 56px;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    background-color: #2F945C;
+    color: white;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-left: 2%;
+    padding: 16px;    
+    text-wrap: nowrap;
+    margin-left: 675px;
+    margin-top: -6%;
+    border: none;
+}
+.rightw{
+    width: 20px;
+    height: 20px;
+    margin-left: 28px;
+    /* poosition: absolute; */
+    padding-top: -4%;
+}
+.rod{
+    padding-top: 59%;
+}
+.pumkin{
+    width: 220%;
+    height: 350px;
+    background-size: cover;
+    background-image: url(../pictures/pumkin.png);
+    margin-left: 10%;
+    border-radius: 8px;
+}                                    
+.twenty{
+    background-color: #FBBC05;
+    border-radius: 12px;
+    border: none;
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    width: 161px;
+    height: 28px;
+    text-wrap: nowrap;
+    margin-top: 148px;
+    margin-left: 33px;
+}
+.arm{
+    font-weight: 600;
+    font-size: 36px;
+    color: white;
+    margin-left: 33px;
+    margin-top: 20px;
+}
+.woman{
+    width: 220%;
+    height: 350px;
+    background-size: cover;
+    background-image: url(../pictures/woman.png);
+    margin-left: 10%;
+    border-radius: 8px;
+    margin-top: 8.7%;
+}
+.pular{
+    color: #101928;
+    font-size: 28px;
+    font-weight: 600;
+    margin-left: 5%;
+}
+.ore{
+    font-size: 14px;
+    font-weight: 500;
+    width: 125px;
+    height: 36px;
+    border-radius: 30px;
+    border: 1px solid #D0D5DD;
+    padding: 8px 12px;
+    margin-right: 5%;
+    margin-top: 1.5%;
+    color: #667185;
+}
+.popu{
+    display: flex;
+    justify-content: space-between;
+}
+.ricebag{
+    /* width: 30%; */
+    height: 260px;
+}
+.ninety{
+    font-size: 18px;
+    font-weight: 600;
+}
+.ninety span{
+    font-size: 12px;
+    font-weight: 500;
+}
+.heels{
+    font-size: 16px;
+    font-weight: 500;
+}
+.ceba{
+    width: 15%;
+    margin-left: 5%;
+}
+.silettos{
+    font-size: 14px;
+    font-weight: 400;
+    color: #1D2939;
+    margin-top: -5px;
+}
+.ninetyone{
+    font-size: 14px;
+    font-weight: 400;
+    margin-top: -0%;
+}
+.starty{
+    display: flex;
+}
+.star{
+    width: 16px;
+    height: 16px;
+}
+.tocart{
+    display: flex;                  
+    justify-content: space-between;
+    width: 130px;
+    height: 36px;
+    border-radius: 16px;
+    padding: 8px 12px;
+    gap: 10px;
+    border: 1px solid #D0D5DD;
+    background-color: transparent;
+}
+.addt{
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 3%;
+    color: #475467;
+    text-wrap: nowrap;
+}
+.eba{
+    margin-right: 2.5%;
+}
+.mixed{
+    width: 90%;
+    height: 345px;
+    margin-top: 5%;
+    background-color: #34EF72;
+    margin-left: 5%;
+    display: flex;
+    justify-content: space-between;
+}
+.pop{
+    display: flex;
+    justify-content: space-between;
+    width: 97.5%;
+}
+.lagos{
+    font-size: 36px;
+    font-weight: 600;
+    color: white;
+}
+.has{
+    width: 141px;
+    height: 56px;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    background-color: #2F945C;
+    color: white;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-left: 2%;
+    padding: 16px;    
+    text-wrap: nowrap;
+    margin-left: 375px;
+    margin-top: -6%;
+    border: none;
+}
+.livery{
+    padding-top: 76px;
+    margin-left: 5%;
+}
+.closing{
+    padding-left: 5%;
+    padding-right: 5%;
+    margin-top: 168px;
+    padding-top: 64px;
+    height: 372px;
+    background-color: rgba(249, 250, 251, 1);
+}
+.closingMobile{
+    display: none;
+}
+.wha{
+    font-size: 12px;
+    font-weight: 600;
+    color: #667185;
+    line-height: 20px;
+}
+.toget{
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 36px;
+}
+.king{
+    font-size: 16px;
+    font-weight: 400;
+    color: #667185;
+}
+.books{
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #E4E7EC;
+    padding-top: 2%;
+}
+.rayna{
+    font-size: 14px;
+    font-weight: 400;
+    color: #98A2B3;
+}
+.popuMobile{
+    display: none;
+}
+.tter{
+    display: flex;
+    flex-direction: row;
+    width: 168px;
+    height: 24px;
+    justify-content: space-between;
+}
+.mixedMobile{
+    display: none;
+}
+.marketMobile{
+    display: none;
+}
+.popMobile{
+    display: none;
+}
+@media (max-width: 768px){
+   body{
+    overflow-x: hidden;
+   }
+   .heading{
+    display: none;
+   }
+   .categories{
+    display: none;
+    flex-direction: column;
+    background-color: white;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    height: 1 rem;
+   }
+   .categories.open{
+    display: flex;
+   }
+   .logoMobile{
+    width: 50%;
+    height: 50%;
+   }
+   .hamburger{
+    display: block;
+    margin-left: 80%;
+    margin-top: -15%;
+   }
+   .search,
+   .inss{
+    display: none;
+   }
+   .line{
+    display: none;
+   }
+   .lineMobile{
+    display: block;
+    background-image: url('../pictures/plant.png');
+    width: 90%;
+    height: 264px;
+    border-radius: 8px;
+    margin-left: 4%;
+    margin-top: 5%;
+   }
+   .endlessMobile{
+    width: 63.86px;
+    height: 9.62px;
+    border-radius: 3.93px;
+    padding: 1.31px 3.93px;
+    gap: 2.62px;
+    background-color: #FBBC05;
+    font-size: 4.58px;
+    font-weight: 600;
+    line-height: 6.55px;
+    color: white;
+    border: none;
+    margin-top: 25%;
+    margin-left: 5%;
+    text-wrap: nowrap;
+   }
+   .itamsMobile{
+    font-size: 19.64px;
+    font-weight: 500;
+    /* line-height: 80%; */
+    color: white;
+    margin-top: 2%;
+    margin-left: 5%;
+   }
+   .itamsMobile span{
+    font-size: 19.64px;
+    font-weight: 700;
+    color: white;
+   }
+   .shapMobile{
+    width: 46.95px;
+    height: 18.47px;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    background-color: #2F945C;
+    color: white;
+    border-radius: 1.96px;
+    font-size: 5.24px;
+    font-weight: 600;
+    gap: 10.27px;
+    margin-top: -5%;
+    margin-left: 5%; 
+    text-wrap: nowrap;   
+    border: none;
+    padding: 5.24px;
+   }
+   .rightMobile{
+    width: 3.15px;
+    height: 6.22px;
+    /* margin-left: -10%; */
+   }
+   .brandMobile{
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 11.78px;
+    margin-left: 5.5%;
+    margin-top: 12%;
+    display: block;
+   }
+   .brandsMobile{
+    display: block;
+    width: 90%;
+    height: 55.95px;
+   }
+   .brands{
+    display: none;
+   }
+   .nikeMobile{
+    width: 10%;
+    height: auto;
+    padding-left: 6%;
+    opacity: 50%;
+   }
+   .etc{
+    display: none;
+   }
+   .etcMobile{
+    display: block;
+    margin-left: 5%;
+    /* margin-top: -30%; */
+    width: 85%;                     
+   }
+   .goriesMobile{
+     display: flex;
+    justify-content: space-between;
+   }
+   .cateMobile{
+    font-size: 14px;
+    font-weight: 600;
+    color: #101928;
+    line-height: 11.78px;
+   }
+   .plutMobile{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-wrap: nowrap;
+    font-size: 10px;
+    font-weight: 400;
+    color: #2F945C;
+    margin-right: -5%;
+   }
+   .plusnaMobile{
+    width: 6.55px;
+    height: 6.55px;
+   }
+   .fastMobile{
+    width: 50%;
+    height: 252.02px;
+    background-image: url('../pictures/fruit.png');
+    border-radius: 8px;
+   }
+   .sellingMobile{
+    /* width: 33.86px; */
+    /* height: 9.62px; */
+    border-radius: 3.93px;
+    font-size: 4.58px;
+    font-weight: 600;
+    line-height: 6.55px;
+    padding: 1.31px , 3.93px;
+    gap: 2.62px;
+    background-color: #FBBC05;
+    color: white;
+    margin-top: 5%;
+    margin-left: 5%;
+    text-wrap: nowrap;
+    border: none;
+   }
+   .tablesMobile{
+    font-size: 11.78px;
+    font-weight: 600;
+    color: white;
+    line-height: 14.4px;
+    margin-top: 161.16px;
+    margin-left: 5%;
+   }
+   .grainsMobile{
+    font-size: 11.78px;
+    font-weight: 600;
+    color: white;
+    line-height: 14.4px;
+    padding-top: 60.55px;
+    margin-left: 5%;
+   }
+   .ragingMobile{
+    font-size: 5.24px;
+    font-weight: 400;
+    line-height: 6.55px;
+    color: white;
+    margin-left: 5%;
+    margin-top: -5%;
+   }
+   .shanMobile{
+    width: 46.95px;
+    height: 18.47px;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    background-color: #2F945C;
+    color: white;
+    border-radius: 1.96px;
+    font-size: 5.24px;
+    padding: 5.24px;
+    font-weight: 600;
+    gap:  3.27px;
+    /* margin-top: -50px; */
+    margin-left: 2%;    
+    border: none;
+   }
+   .beansMobile{
+    width: 52%;
+    height: 122.08px;
+    background-image: url('../pictures/beans.png');
+    background-size: cover;
+    border-radius: 8px;
+    margin-top: -81%;
+    margin-left: 53%;
+   }
+   .best{
+    display: none;
+   }
+   .appleMobile{
+    width: 52%;
+    height: 122.08px;
+    background-image: url('../pictures/apple.png');
+    background-size: cover;
+    border-radius: 8px;  
+    margin-left: 53%;
+    margin-top: -1%;
+   }
+   .bestMobile{
+    width: 90%;
+    height: auto;
+    margin-left: 5%;
+    margin-top: 20%;
+    color: #101928;
+    display: block;
+   }
+   .provideMobile{
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 27.51px;
+    text-wrap: nowrap;
+   }
+   .ductsMobile{
+    font-size: 16px;
+    font-weight: 600;
+    text-wrap: nowrap;
+   }
+   .bockMobile{
+     font-size: 12px;
+    font-weight: 400;
+    color: #475367;
+    line-height: 20px;
+   }
+   .marketMobile{
+     width: 229.13px;
+    height: 176.15pxpx;
+    margin-left: 5%;
+    margin-top: 5%;
+    display: flex;
+   }
+   .market{
+    display: none;
+   }
+   .onionMobile{
+    width: 204.13px;
+    height: 156.15px;
+    background-image: url('../pictures/onion.png');
+    background-size: cover;
+    border-radius: 3.31px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: absolute;
+   }
+   .probMobile{
+    display: flex;
+    justify-content: space-between;
+    width: 95%;
+   }
+   .eightMobile{
+     width: 43.95px;
+    height: 9.65px;
+    gap: 2.65px;
+    border-radius: 3.97px;
+    border: 0.33px solid #FBBC05;
+    padding: 1.32px 3.97px;
+    margin-top: 12.91px;
+    margin-left: 13.24px;
+    background-color: transparent;
+    color: #FBBC05; 
+    font-size: 4.64px;
+    font-weight: 600                ;
+   }
+   .arrowupMobile{
+    width: 18.54px;
+    height: 18.54px;
+    margin-top: 9px;
+   }
+   .shoMobile{
+    font-size: 11.92px;
+    font-weight: 600;
+    line-height: 14.57px;
+    letter-spacing: -2%;
+    color: white;
+    margin-left: 13.24px;
+    /* padding-top: 111.21px; */
+    text-wrap: nowrap;
+   }
+   .shaMobile{
+    width: 47.19px;
+    height: 18.6px;
+    /* position: absolute; */
+    display: flex;
+    align-items: center;
+    background-color: #2F945C;
+    color: white;
+    border-radius: 1.99px;
+    font-size: 5.3px;
+    font-weight: 600;
+    padding: 5.3px;    
+    text-wrap: nowrap;
+    border: none;
+    margin-top: 15.7px;
+    margin-right: 5%;
+   }
+   .rightwMobile{
+     width: 7.95px;
+    height: 7.95px;
+    margin-left: 2.65px;
+    /* position: absolute; */
+    padding-top: 5.32px;
+    padding-bottom: 5.32px;
+    padding-right: 5.32px;
+   }
+   .popu{
+    display: none;
+   }
+   .pumkinMobile{
+    width: 140.26px;
+    height: 72.78px;
+    background-size: cover;
+    background-image: url(../pictures/pumkin.png);
+    margin-left: 150%;
+    border-radius: 3.31px;
+   }
+   .twentyMobile{
+    background-color: #FBBC05;
+    border-radius: 3.95px;
+    border: none;
+    color: white;
+    font-weight: 600;
+    font-size: 4.64px;
+    width: 43.95px;
+    height: 9.65px;
+    text-wrap: nowrap;
+    margin-top: 30px;
+    margin-left: 14px;
+   }
+   .armMobile{
+    font-weight: 600;
+    font-size: 9.27px;
+    color: white;
+    margin-left: 13.93px;
+    margin-top: 6.62px;
+   }
+   .womanMobile{
+     width: 140.26px;
+    height: 77.78px;
+    background-size: cover;
+    background-image: url(../pictures/woman.png);
+    margin-left: 10%;
+    border-radius: 3.31px;
+    margin-top: 3.7%;
+    margin-left: 150%;
+   }
+   .popuMobile{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-right: 4%;
+   }
+   .pularMobile{
+    color: #101928;
+    font-size: 14px;
+    font-weight: 600;
+    margin-left: 5%;
+   }
+   .oreMobile{
+    font-size: 10px;
+    font-weight: 400;
+    width: 87.73px;
+    height: 24.64px;
+    border-radius: 10.69px;
+    border: 1px solid #D0D5DD;
+    padding: 5.31px 8.01px;
+    margin-right: 5%;
+    margin-top: 2.9%;
+    color: #667185;
+   }
+   .pop{
+    display: none;
+   }
+   .popMobile{
+    display: flex;
+   }
+   .ricebagMobile{
+    width: 161px;
+    height: 143.64px;
+   }
+   .cebaMobile{
+    width: 15%;
+    margin-left: 10%;
+    margin-right: 2.5%;
+   }
+   .lems{
+    width: 53%;
+   }
+   .smel{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+   }
+   .popu{
+    display: flex;
+    justify-content: space-between;
+    width: 150px;
+   }
+   .heelsMobile{
+     font-size: 14px;
+    font-weight: 500;
+    text-wrap: nowrap;
+   }
+   .ninetyMobile{
+    font-size: 12.02px;
+    font-weight: 600;
+    padding-top: 2%;
+   }
+   .ninetyMobile span{
+     font-size: 7.35px;
+    font-weight: 700;
+   }
+   .silettosMobile{
+     font-size: 10px;
+    font-weight: 400;
+    color: #1D2939;
+    text-wrap: nowrap;
+    margin-top: -5px;
+   }
+   .aet{
+    display: flex;
+    flex-direction: row;
+   }
+   .starMobile{
+    width: 10.69px;
+    height: 10.69px;
+   }
+   .ninetyoneMobile{
+     font-size: 9.35px;
+    font-weight: 400;
+    margin-top: -0%;
+   }
+   .tocartMobile{
+    display: flex;                  
+    justify-content: space-between;
+    width: 87.73px;
+    height: 24.69px;
+    border-radius: 10.69px;
+    padding: 5.34px 8.01px;
+    gap: 6.68px;
+    border: 1px solid #D0D5DD;
+    background-color: transparent;
+   }
+   .bcartMobile{
+    width: 11.69px;
+    height: 11.69px;
+   }
+   .addtMobile{
+     font-size: 9.35px;
+    font-weight: 600;
+    margin-top: 3%;
+    color: #475467;
+    text-wrap: nowrap;
+   }
+   .popu{
+    display: none;
+   }
+   .mixed{
+    display: none;
+   }
+   .mixedMobile{
+    width: 90%;
+    height: 101px;
+    margin-top: 5%;
+    background-color: #34EF72;
+    margin-left: 5%;
+    display: flex;
+    justify-content: space-between;
+   }
+   .lagosMobile{
+    font-size: 16.84px;
+    font-weight: 600;
+    color: white;
+   }
+   .liveryMobile{
+     padding-top: 16px;
+    margin-left: 5%;
+    display: flex;
+   }
+   .hasMobile{
+    width: 46.95px;
+    height: 18.47px;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    background-color: #2F945C;
+    color: white;
+    border-radius: 1.96px;
+    font-size: 5.24px;
+    font-weight: 600;
+    padding: 5.24px;    
+    text-wrap: nowrap;
+    margin-left: 139.6px;
+    margin-top: 31.76px;
+    border: none;
+   }
+   .closing{
+    display: none;
+   }
+   .closingMobile{
+    padding-left: 5%;
+    padding-right: 5%;
+    margin-top: 68px;
+    padding-top: 64px;
+    height: 372px;
+    background-color: rgba(249, 250, 251, 1);
+    display: block;
+   }
+   .whaMobile{
+    font-size: 3.58px;
+    font-weight: 600;
+    color: #667185;
+    line-height: 5.97px;
+   }
+   .togetMobile{
+     font-size: 8.36px;
+    font-weight: 700;
+    line-height: 10.75px;
+   }
+   .kingMobile{
+     font-size: 4.78px;
+    font-weight: 400;
+    color: #667185;
+   }
+   .tterMobile{
+     display: flex;
+    flex-direction: row;
+    width: 50.17px;
+    height: 7.17px;
+    justify-content: space-between;
+   }
+   .ceebook{
+    width: 7.17px;
+    height: 7.17px;
+   }
+   .raynaMobile{
+     font-size: 4.18px;
+    font-weight: 400;
+    color: #98A2B3;
+   }
+}
