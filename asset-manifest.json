@@ -1,0 +1,31 @@
+{
+  "files": {
+    "main.css": "/Promix/static/css/main.a42b637d.css",
+    "main.js": "/Promix/static/js/main.50adc587.js",
+    "static/js/453.792a01ed.chunk.js": "/Promix/static/js/453.792a01ed.chunk.js",
+    "static/media/plant.png": "/Promix/static/media/plant.5c1fac6df0c8e711e994.png",
+    "static/media/fruit.png": "/Promix/static/media/fruit.8717b81daf30c34bda33.png",
+    "static/media/onion.png": "/Promix/static/media/onion.33a6f43b4b07ca29d6b6.png",
+    "static/media/apple.png": "/Promix/static/media/apple.4615f699fae2bf606144.png",
+    "static/media/beans.png": "/Promix/static/media/beans.47dfb555807206ef0e42.png",
+    "static/media/woman.png": "/Promix/static/media/woman.14327298b17a2be43414.png",
+    "static/media/pumkin.png": "/Promix/static/media/pumkin.30e8686a9dc25c83e508.png",
+    "static/media/ewedu.png": "/Promix/static/media/ewedu.90a7ddbd8793dcfe677b.png",
+    "static/media/beansbag.png": "/Promix/static/media/beansbag.f68de9bb74d98ac3a8be.png",
+    "static/media/ricebag.png": "/Promix/static/media/ricebag.682ff5f93359e88ccf20.png",
+    "static/media/flower.png": "/Promix/static/media/flower.4b8c0b62fcbe462169bc.png",
+    "static/media/zara.png": "/Promix/static/media/zara.1a781dc1df13d8369252.png",
+    "static/media/garri.png": "/Promix/static/media/garri.7b6f0f96c8776e7ac956.png",
+    "static/media/lotus.png": "/Promix/static/media/lotus.1b8ddfaccd7d536aef60.png",
+    "static/media/north.png": "/Promix/static/media/north.2865809b71121752e463.png",
+    "static/media/logo.svg": "/Promix/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/Promix/index.html",
+    "main.a42b637d.css.map": "/Promix/static/css/main.a42b637d.css.map",
+    "main.50adc587.js.map": "/Promix/static/js/main.50adc587.js.map",
+    "453.792a01ed.chunk.js.map": "/Promix/static/js/453.792a01ed.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a42b637d.css",
+    "static/js/main.50adc587.js"
+  ]
+}
