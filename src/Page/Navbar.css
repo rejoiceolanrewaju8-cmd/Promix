@@ -1260,7 +1260,7 @@
     padding-right: 5%;
     margin-top: 68px;
     padding-top: 64px;
-    height: 372px;
+    /* height: 372px; */
     background-color: rgba(249, 250, 251, 1);
     display: block;
    }
